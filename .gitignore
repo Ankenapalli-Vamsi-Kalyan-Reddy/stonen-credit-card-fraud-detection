@@ -1,0 +1,10 @@
+data/
+*.parquet
+*.csv
+xgb_*.json
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.tmp/
