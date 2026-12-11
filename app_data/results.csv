@@ -1,0 +1,4 @@
+model,PR-AUC,ROC-AUC,recall@0.1%,recall@0.5%,recall@1%
+baseline,0.074,0.926,0.133,0.326,0.42
+graph_nolabel,0.665,0.998,0.572,0.866,0.931
+graph_nolabel_emb,0.698,0.998,0.602,0.883,0.942

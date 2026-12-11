@@ -6,5 +6,10 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 venv/
+.det/
 .env
 .tmp/
+
+# but DO keep the small demo data the app needs
+!app_data/*.parquet
+!app_data/*.csv
